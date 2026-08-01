@@ -1,0 +1,51 @@
+:root {
+  /* Backgrounds */
+  --bg-primary: #030712;
+  --bg-secondary: #050816;
+  --bg-tertiary: #0B1120;
+
+  /* Accents */
+  --accent-cyan: #00F5FF;
+  --accent-violet: #7C3AED;
+  --accent-magenta: #FF00C8;
+  --accent-green: #14F195;
+
+  /* Text */
+  --text-primary: #FFFFFF;
+  --text-secondary: #B8C0CC;
+  --text-muted: #6B7280;
+
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, var(--accent-cyan), var(--accent-violet));
+  --grad-secondary: linear-gradient(135deg, var(--accent-violet), var(--accent-magenta));
+  --grad-full: linear-gradient(120deg, var(--accent-cyan) 0%, var(--accent-violet) 50%, var(--accent-magenta) 100%);
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(16px);
+
+  /* Type */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+
+  /* Motion */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quick: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --dur-fast: 0.3s;
+  --dur-med: 0.6s;
+  --dur-slow: 1.2s;
+
+  /* Layout */
+  --max-width: 1280px;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+}

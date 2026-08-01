@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palak Mittal — Software Engineer</title>
+<meta name="description" content="Palak Mittal — Software Engineer Intern. B.Tech CSE, full-stack developer building with React, Node.js and AI-integrated products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">PALAK <span>MITTAL</span></div>
+  <div class="loader-bar-track"><div class="loader-bar-fill" id="loaderFill"></div></div>
+  <div class="loader-percent" id="loaderPercent">0%</div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor-label" id="cursorLabel"></div>
+
+<!-- BACKGROUND -->
+<canvas id="galaxy-canvas"></canvas>
+<div class="aurora"></div>
+<div class="noise-overlay"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">PM<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link" data-magnetic>About</a></li>
+      <li><a href="#skills" class="nav-link" data-magnetic>Skills</a></li>
+      <li><a href="#experience" class="nav-link" data-magnetic>Experience</a></li>
+      <li><a href="#projects" class="nav-link" data-magnetic>Projects</a></li>
+      <li><a href="#achievements" class="nav-link" data-magnetic>Achievements</a></li>
+      <li><a href="#contact" class="nav-link" data-magnetic>Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta" data-magnetic>Let's talk</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="hero-kicker"><span class="dot"></span>Open to Software Engineer Internships</div>
+      <h1 class="hero-title">
+        <span class="line">Hi, I'm Palak —</span>
+        <span class="line gradient-text">I build full‑stack</span>
+        <span class="line">products that ship.</span>
+      </h1>
+      <div class="hero-role">I write code for <span id="typedRole"></span></div>
+      <p class="hero-desc">B.Tech Computer Science student (CGPA 9.00) building with React, Node.js and AI-integrated features — from a geo-fenced OTP security system to a full-stack AI finance platform. SAP HackFest '25 National Finalist among 5,000+ participants.</p>
+      <div class="hero-actions">
+        <a href="assets/Palak_Mittal_Resume.pdf" class="btn btn-primary" data-magnetic download>Download Résumé</a>
+        <a href="https://github.com/PALAK-MITTAL" target="_blank" rel="noopener" class="btn btn-outline" data-magnetic>GitHub</a>
+        <a href="https://linkedin.com/in/palak-mittal-321398258" target="_blank" rel="noopener" class="btn btn-outline" data-magnetic>LinkedIn</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:palakmittal130404@gmail.com" class="social-icon" data-magnetic aria-label="Email">✉</a>
+        <a href="tel:+919084028537" class="social-icon" data-magnetic aria-label="Phone">☎</a>
+        <a href="https://github.com/PALAK-MITTAL" target="_blank" rel="noopener" class="social-icon" data-magnetic aria-label="GitHub">GH</a>
+        <a href="https://linkedin.com/in/palak-mittal-321398258" target="_blank" rel="noopener" class="social-icon" data-magnetic aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="blob-wrap">
+        <div class="blob-shape"></div>
+        <div class="hero-photo-ring" data-tilt><img src="assets/images/profile.jpeg" alt="Palak Mittal"></div>
+        <div class="orbit-chip chip-1">⚡ React.js</div>
+        <div class="orbit-chip chip-2">🧠 AI Tools</div>
+        <div class="orbit-chip chip-3">🔐 Security</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span>Scroll</span><span class="stick"></span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="glass-card about-card reveal">
+        <p class="eyebrow">Profile</p>
+        <div class="about-stats">
+          <div><div class="stat-num">9.00</div><div class="stat-label">CGPA</div></div>
+          <div><div class="stat-num">Top 25</div><div class="stat-label">SAP HackFest '25</div></div>
+          <div><div class="stat-num">2</div><div class="stat-label">Patents Published</div></div>
+          <div><div class="stat-num">2+</div><div class="stat-label">Shipped Projects</div></div>
+        </div>
+        <div class="code-float">const engineer = {
+  name: "Palak Mittal",
+  focus: ["full-stack", "security", "AI"],
+  status: "open to internships"
+};</div>
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About Me</p>
+        <h2 class="section-title" style="margin-bottom: var(--space-sm);">Engineering with <span class="gradient-text">precision</span> and curiosity.</h2>
+        <p>I'm a Computer Science undergraduate at <span class="highlight">G.L. Bajaj Institute of Technology and Management</span>, currently maintaining a 9.00 CGPA. My work spans fintech implementation, security-first application design, and AI-integrated web platforms.</p>
+        <p>As an <span class="highlight">Implementation Engineer Intern at Q2 Software</span>, I shipped 100+ mobile builds and 45+ support patches for a live fintech product, while building internal Python automation tools that cut manual engineering effort for the team.</p>
+        <p>Outside of internships, I've placed as a <span class="highlight">Top 25 National Finalist at SAP HackFest '25</span> (among 5,000+ participants) and as <span class="highlight">1st Runner-Up at Katathon</span> for a metaverse application, and I've published <span class="highlight">2 patents</span> in cybersecurity and communication systems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Capabilities</p>
+      <h2 class="section-title">Skills, orbiting.</h2>
+      <p class="section-sub">Hover a sphere to see it up close. Grouped by category below.</p>
+    </div>
+    <div class="skills-orbit-wrap reveal">
+      <div class="orbit-ring r1"></div>
+      <div class="orbit-ring r2"></div>
+      <div class="orbit-ring r3"></div>
+      <div class="orbit-center">Full-Stack<br>Engineer</div>
+      <div id="orbitSpheres"></div>
+    </div>
+    <div class="skill-categories" id="skillCategories"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Career So Far</p>
+      <h2 class="section-title">Experience & Recognition.</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-line"><div class="timeline-line-fill" id="timelineFill"></div></div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-date">Sep 2025 — Feb 2026 · Bangalore</div>
+          <div class="timeline-role">Implementation Engineer Intern</div>
+          <div class="timeline-org">Q2 Software</div>
+          <ul class="timeline-list">
+            <li>Shipped 100+ mobile application builds and 45+ support patches, with 10+ production-to-PTE deployments, following coding standards and QA compliance at every stage.</li>
+            <li>Improved release reliability through consistent unit and integration testing, validating deliverables against team quality guidelines before deployment.</li>
+            <li>Built 2 internal automation tools in Python and Tkinter, cutting repetitive manual engineering work adopted team-wide.</li>
+            <li>Coordinated concurrent releases across Jenkins, JIRA and Salesforce, communicating status and blockers clearly with cross-functional teams.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-date">Aug 2025 · Coimbatore</div>
+          <div class="timeline-role">Finalist — SAP HackFest '25</div>
+          <div class="timeline-org">Top 25 National Finalist among 5,000+ participants</div>
+          <ul class="timeline-list">
+            <li>Advanced to the National Grand Finals with a 5-person team, designing GeoOTP under ambiguous, time-constrained conditions.</li>
+            <li>Built a secure OTP verification system combining real-time GPS validation, IP/device checks and SIM-swap detection to prevent phishing and unauthorized access.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <div class="timeline-date">Nov 2022 — May 2026 · Greater Noida, India</div>
+          <div class="timeline-role">B.Tech, Computer Science & Engineering</div>
+          <div class="timeline-org">G.L. Bajaj Institute of Technology and Management · CGPA 9.00</div>
+          <ul class="timeline-list">
+            <li>Engineering Physics: 100/100. College Topper, First Year B.Tech — SGPA 9.86 (Sem 1), 9.18 (Sem 2).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Selected Work</p>
+      <h2 class="section-title">Projects.</h2>
+      <p class="section-sub">Two builds that reflect how I think about security and product engineering.</p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="glass-card project-card reveal" data-tilt>
+        <span class="project-badge">SAP HackFest '25 · Top 25 Finalist</span>
+        <h3 class="project-title">GeoOTP — Location-Based OTP Tracking</h3>
+        <p class="project-desc">A geo-fenced OTP verification system that blocks phishing and unauthorized access by validating a user's live location, device and network before releasing a one-time password.</p>
+        <div class="project-tech">
+          <span class="tech-badge">React.js</span><span class="tech-badge">Node.js</span>
+          <span class="tech-badge">Express.js</span><span class="tech-badge">MongoDB</span>
+          <span class="tech-badge">Axios</span><span class="tech-badge">Nodemailer</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/PALAK-MITTAL" target="_blank" rel="noopener" data-magnetic>GitHub ↗</a>
+          <button class="expand-toggle" data-expand>+ Expand details</button>
+        </div>
+        <div class="project-details">
+          <ul class="timeline-list">
+            <li>Engineered a Haversine-based geo-fencing algorithm validating real-time GPS coordinates against a registered location before releasing an OTP.</li>
+            <li>Layered IP-address and device-fingerprint verification with SIM-swap detection, flagging mismatched combinations as high-risk.</li>
+            <li>Designed a GPS-fallback using IP-based geolocation for edge cases like indoor GPS degradation, keeping the system usable without compromising security.</li>
+            <li>Built as part of a 5-person team — Top 25 National Finalist among 5,000+ participants.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="glass-card project-card reveal" data-tilt>
+        <span class="project-badge">Personal Project</span>
+        <h3 class="project-title">Full-Stack AI Finance Platform</h3>
+        <p class="project-desc">An end-to-end personal finance platform with AI-powered receipt scanning, real-time budget alerts, and financial insights that surface spending patterns.</p>
+        <div class="project-tech">
+          <span class="tech-badge">React 19</span><span class="tech-badge">Next.js 15</span>
+          <span class="tech-badge">Tailwind CSS</span><span class="tech-badge">Supabase</span>
+          <span class="tech-badge">Prisma</span><span class="tech-badge">Clerk</span>
+          <span class="tech-badge">Inngest</span><span class="tech-badge">Arcjet</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/PALAK-MITTAL" target="_blank" rel="noopener" data-magnetic>GitHub ↗</a>
+          <button class="expand-toggle" data-expand>+ Expand details</button>
+        </div>
+        <div class="project-details">
+          <ul class="timeline-list">
+            <li>Built secure authentication with Clerk and real-time expense tracking across spending categories.</li>
+            <li>Integrated AI-powered receipt scanning that auto-extracts and categorizes transaction data, plus AI-driven budget recommendations.</li>
+            <li>Automated real-time budget alerts using Inngest's event-driven workflows as spending approaches set limits.</li>
+            <li>Architected a scalable backend with Supabase and Prisma, and added bot protection with Arcjet Shield.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Milestones</p>
+      <h2 class="section-title">Achievements.</h2>
+    </div>
+    <div class="achieve-grid">
+      <div class="glass-card achieve-card reveal">
+        <div class="achieve-icon">🏆</div>
+        <div class="achieve-num" data-count="25">0</div>
+        <div class="achieve-label">Top National Finalist rank — SAP HackFest '25, among 5,000+ participants</div>
+      </div>
+      <div class="glass-card achieve-card reveal">
+        <div class="achieve-icon">🥈</div>
+        <div class="achieve-num" data-count="1" data-suffix="st">0</div>
+        <div class="achieve-label">Runner-Up, Katathon — Metaverse application</div>
+      </div>
+      <div class="glass-card achieve-card reveal">
+        <div class="achieve-icon">📄</div>
+        <div class="achieve-num" data-count="2">0</div>
+        <div class="achieve-label">Patents published — cybersecurity & communication systems</div>
+      </div>
+      <div class="glass-card achieve-card reveal">
+        <div class="achieve-icon">🎓</div>
+        <div class="achieve-num" data-count="9.86">0</div>
+        <div class="achieve-label">SGPA, Semester 1 — College Topper, First Year B.Tech</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Continuous Learning</p>
+      <h2 class="section-title">Certifications.</h2>
+    </div>
+    <div class="cert-track reveal">
+      <div class="glass-card cert-card">
+        <div class="cert-icon">💻</div>
+        <div class="cert-title">DSA with C++</div>
+        <div class="cert-issuer">Love Babbar — CodeHelp</div>
+      </div>
+      <div class="glass-card cert-card">
+        <div class="cert-icon">📱</div>
+        <div class="cert-title">React Native</div>
+        <div class="cert-issuer">Udemy</div>
+      </div>
+      <div class="glass-card cert-card">
+        <div class="cert-icon">⚙️</div>
+        <div class="cert-title">Programming in C — Elite Certification (Score: 73%)</div>
+        <div class="cert-issuer">NPTEL, 2023</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Academics</p>
+      <h2 class="section-title">Education.</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="glass-card edu-card reveal">
+        <div class="edu-degree">B.Tech, Computer Science & Engineering</div>
+        <div class="edu-school">G.L. Bajaj Institute of Technology and Management</div>
+        <div class="edu-meta">CGPA 9.00 · Engineering Physics 100/100</div>
+        <div class="edu-meta">Nov 2022 — May 2026 · Greater Noida, India</div>
+      </div>
+      <div class="glass-card edu-card reveal">
+        <div class="edu-degree">Intermediate</div>
+        <div class="edu-school">B.D.M. Public School</div>
+        <div class="edu-meta">94.6% · Mathematics 100/100, Physical Education 100/100</div>
+        <div class="edu-meta">April 2020 — March 2022 · Bulandshahr, UP</div>
+      </div>
+      <div class="glass-card edu-card reveal">
+        <div class="edu-degree">Matriculation</div>
+        <div class="edu-school">B.D.M. Public School</div>
+        <div class="edu-meta">95.2%</div>
+        <div class="edu-meta">April 2019 — March 2020 · Bulandshahr, UP</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <p class="eyebrow">Get In Touch</p>
+      <h2 class="section-title" style="margin-bottom: var(--space-sm);">Let's build something.</h2>
+      <p class="section-sub" style="margin-bottom: var(--space-md);">Open to Software Engineer internships — reach out directly or send a message.</p>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">✉</div>
+        <div><div class="contact-info-label">Email</div><div class="contact-info-value">palakmittal130404@gmail.com</div></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">☎</div>
+        <div><div class="contact-info-label">Phone</div><div class="contact-info-value">+91-9084028537</div></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">in</div>
+        <div><div class="contact-info-label">LinkedIn</div><div class="contact-info-value">palak-mittal-321398258</div></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">GH</div>
+        <div><div class="contact-info-label">GitHub</div><div class="contact-info-value">PALAK-MITTAL</div></div>
+      </div>
+    </div>
+    <form class="glass-card reveal" style="padding: var(--space-md);" id="contactForm" novalidate>
+      <div class="form-group">
+        <input type="text" class="form-input" id="fName" placeholder=" " required>
+        <label class="form-label" for="fName">Your Name</label>
+        <div class="form-error" id="errName"></div>
+      </div>
+      <div class="form-group">
+        <input type="email" class="form-input" id="fEmail" placeholder=" " required>
+        <label class="form-label" for="fEmail">Your Email</label>
+        <div class="form-error" id="errEmail"></div>
+      </div>
+      <div class="form-group">
+        <textarea class="form-textarea" id="fMessage" rows="4" placeholder=" " required></textarea>
+        <label class="form-label" for="fMessage">Message</label>
+        <div class="form-error" id="errMessage"></div>
+      </div>
+      <button type="submit" class="btn btn-primary" data-magnetic style="width:100%; justify-content:center;">Send Message</button>
+      <div class="form-status" id="formStatus"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <div class="nav-logo" style="margin-bottom: 0.6rem;">PM<span>.</span></div>
+      <p class="footer-quote">"Code is the closest thing we have to a superpower." — building, one commit at a time.</p>
+    </div>
+    <div style="display:flex; gap:1rem; align-items:center;">
+      <a href="mailto:palakmittal130404@gmail.com" class="social-icon" data-magnetic aria-label="Email">✉</a>
+      <a href="https://github.com/PALAK-MITTAL" target="_blank" rel="noopener" class="social-icon" data-magnetic aria-label="GitHub">GH</a>
+      <a href="https://linkedin.com/in/palak-mittal-321398258" target="_blank" rel="noopener" class="social-icon" data-magnetic aria-label="LinkedIn">in</a>
+      <button class="back-to-top" id="backToTop" data-magnetic aria-label="Back to top">↑</button>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Palak Mittal. Designed & built from scratch.</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/loader.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/three-bg.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
